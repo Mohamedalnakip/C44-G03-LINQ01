@@ -1,0 +1,14 @@
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/bin/Debug/net9.0/LINQAssignment
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/bin/Debug/net9.0/LINQAssignment.deps.json
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/bin/Debug/net9.0/LINQAssignment.runtimeconfig.json
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/bin/Debug/net9.0/LINQAssignment.dll
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/bin/Debug/net9.0/LINQAssignment.pdb
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/obj/Debug/net9.0/LINQAssignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/obj/Debug/net9.0/LINQAssignment.AssemblyInfoInputs.cache
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/obj/Debug/net9.0/LINQAssignment.AssemblyInfo.cs
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/obj/Debug/net9.0/LINQAssignment.csproj.CoreCompileInputs.cache
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/obj/Debug/net9.0/LINQAssignment.dll
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/obj/Debug/net9.0/refint/LINQAssignment.dll
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/obj/Debug/net9.0/LINQAssignment.pdb
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/obj/Debug/net9.0/LINQAssignment.genruntimeconfig.cache
+/Users/mohamedfaisal/Documents/RiderProjects/LINQAssignment/LINQAssignment/obj/Debug/net9.0/ref/LINQAssignment.dll
